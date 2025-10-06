@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Juicios Aprendices Ficha</title>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+    <div class="main-container">
+        <h2>Bienvenido, <span id="userName"></span></h2>
+        <button id="logoutBtn">Salir</button>
+        <label for="fichaSelect">Seleccione Ficha:</label>
+        <select id="fichaSelect" onchange="loadAprendices()">
+            <option value="">SELECCIONE</option>
+        </select>
+        <label for="aprendizSelect">No. Documento Aprendiz:</label>
+        <select id="aprendizSelect" disabled onchange="showAprendizData()">
+            <option value="">Seleccione No. Documento Aprendiz</option>
+        </select>
+        <p>Programa: <input id="programa" readonly></p>
+        <p>Estado Aprendiz: <span id="estado"></span></p>
+        <p>Nombres: <span id="nombres"></span></p>
+        <p>Apellidos: <span id="apellidos"></span></p>
+        <p>Total Juicios Evaluados: <span id="aprobados">0</span></p>
+        <p>Total Por Evaluar: <span id="porEvaluar">0</span></p>
+        <table id="juiciosTable">
+            <tr>
+                <th>Competencia</th>
+                <th>Resultado de Aprendizaje</th>
+                <th>Juicio Evaluativo</th>
+                <th>Fecha y Hora</th>
+                <th>Instructor que Evaluó</th>
+            </tr>
+            <tbody id="juiciosTableBody"></tbody>
+        </table>
+    </div>
+    <script src="js/app.js"></script>
+    <script src="js/fichasADSO.js"></script>
+    <script src="js/aprendicesFicha.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>BUSCADOR CTPI</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="loginScreen">
+    <h2>INICIO</h2>
+    <input type="text" id="user" placeholder="Usuario"><br><br>
+    <input type="password" id="pass" placeholder="Contraseña"><br><br>
+    <button id="btnIngresar">Ingresar</button>
+  </div>
+
+  <!-- Se usa import/export -->
+  <script type="module">
+    import { doLogin } from "./js/validarIngreso.js";
+
+    document.getElementById("btnIngresar").addEventListener("click", () => {
+      doLogin();
+    });
+  </script>
+</body>
+</html>
